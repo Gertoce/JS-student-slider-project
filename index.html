@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Completed Projects</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600&family=Yeseva+One&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <section class="projects" aria-labelledby="projects-title">
+    <div class="projects__container">
+      <div class="projects__info">
+        <h1 class="projects__title" id="projects-title">
+          Completed<br />projects
+        </h1>
+        <p class="projects__lead">
+          Only a small part of the work performed by our company is presented
+          on the site. For 14 years on in the construction market we have made
+          happy more than 1000 families
+        </p>
+
+        <dl class="projects__specs">
+          <div class="projects__spec">
+            <dt class="projects__spec-label">City:</dt>
+            <dd class="projects__spec-value" data-field="city"></dd>
+          </div>
+          <div class="projects__spec">
+            <dt class="projects__spec-label">Apartment area:</dt>
+            <dd class="projects__spec-value" data-field="area"></dd>
+          </div>
+          <div class="projects__spec">
+            <dt class="projects__spec-label">Repair time:</dt>
+            <dd class="projects__spec-value" data-field="time"></dd>
+          </div>
+          <div class="projects__spec">
+            <dt class="projects__spec-label">Repair cost:</dt>
+            <dd class="projects__spec-value" data-field="cost"></dd>
+          </div>
+        </dl>
+
+        <div class="slider-controls" role="group" aria-label="Slider navigation">
+          <button
+            type="button"
+            class="slider-controls__arrow slider-controls__arrow--prev"
+            aria-label="Previous project"
+          >
+            <svg width="42" height="14" viewBox="0 0 42 14" fill="none" aria-hidden="true">
+              <path d="M41 7H1M1 7L7 1M1 7L7 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+	  
+	  <div class="slider-controls__dots" role="tablist" aria-label="Select project slide"></div>
+
+          <button
+            type="button"
+            class="slider-controls__arrow slider-controls__arrow--next"
+            aria-label="Next project"
+          >
+            <svg width="42" height="14" viewBox="0 0 42 14" fill="none" aria-hidden="true">
+              <path d="M1 7H41M41 7L35 1M41 7L35 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="projects__showcase">
+        <nav class="projects__nav" aria-label="Completed projects">
+          <ul class="projects__nav-list"></ul>
+        </nav>
+
+        <div class="projects__viewport">
+          <img
+            class="projects__image"
+            src=""
+            alt=""
+            data-field="image"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="./script.js"></script>
+</body>
+</html>
